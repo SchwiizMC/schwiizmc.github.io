@@ -3,15 +3,69 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SchwiizMC — Es Schwiizer Minecraft Server Projekt für alli</title>
-<meta name="description" content="Es Schwiizer Minecraft Projekt für alli! 🇨🇭🎮 Discord, TikTok, Instagram.">
-<meta property="og:title" content="SchwiizMC">
-<meta property="og:description" content="Es Schwiizer Minecraft Projekt für alli! 🇨🇭🎮">
+<title>SchwiizMC – Schweizer Minecraft Java Server | schwiizmc.ch</title>
+<meta name="description" content="SchwiizMC ist ein Schweizer Minecraft-Server für Java Edition. Verbinde dich mit schwiizmc.ch, entdecke die Live Map und triff die Community auf Discord.">
+<link rel="canonical" href="https://schwiizmc.ch/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:locale" content="de_CH">
+<meta property="og:site_name" content="SchwiizMC">
+<meta property="og:title" content="SchwiizMC – Schweizer Minecraft Java Server">
+<meta property="og:description" content="SchwiizMC ist ein Schweizer Minecraft-Server für Java Edition. Verbinde dich mit schwiizmc.ch, entdecke die Live Map und triff die Community auf Discord.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="img/logo.png">
+<meta property="og:url" content="https://schwiizmc.ch/">
+<meta property="og:image" content="https://schwiizmc.ch/img/logo.png">
+<meta property="og:image:alt" content="SchwiizMC Logo mit Schweizer Kreuz">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SchwiizMC – Schweizer Minecraft Java Server">
+<meta name="twitter:description" content="SchwiizMC ist ein Schweizer Minecraft-Server für Java Edition. Verbinde dich mit schwiizmc.ch, entdecke die Live Map und triff die Community auf Discord.">
+<meta name="twitter:image" content="https://schwiizmc.ch/img/logo.png">
 <meta name="theme-color" content="#0a1020">
 <link rel="icon" type="image/png" href="img/logo.png">
-<link rel="stylesheet" href="css/style.css?v=20261113">
+<link rel="stylesheet" href="css/style.css?v=20261129-ip">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://schwiizmc.ch/#community",
+      "name": "SchwiizMC",
+      "url": "https://schwiizmc.ch/",
+      "logo": "https://schwiizmc.ch/img/logo.png",
+      "description": "Schweizer Minecraft-Community mit einem Server für Minecraft Java Edition.",
+      "sameAs": [
+        "https://discord.gg/pHsRKqUXRZ",
+        "https://www.tiktok.com/@schwiizmc",
+        "https://www.instagram.com/SchwiizMC"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://schwiizmc.ch/#website",
+      "url": "https://schwiizmc.ch/",
+      "name": "SchwiizMC",
+      "inLanguage": "de-CH",
+      "publisher": {
+        "@id": "https://schwiizmc.ch/#community"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://schwiizmc.ch/#webpage",
+      "url": "https://schwiizmc.ch/",
+      "name": "SchwiizMC – Schweizer Minecraft Java Server",
+      "description": "SchwiizMC ist ein Schweizer Minecraft-Server für Java Edition. Verbinde dich mit schwiizmc.ch, entdecke die Live Map und triff die Community auf Discord.",
+      "inLanguage": "de-CH",
+      "isPartOf": {
+        "@id": "https://schwiizmc.ch/#website"
+      },
+      "about": {
+        "@id": "https://schwiizmc.ch/#community"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <div class="bg" aria-hidden="true"></div>
@@ -19,13 +73,24 @@
   <main>
     <header class="hero">
       <div class="logo-wrap">
-        <img class="logo" src="img/logo.png" alt="SchwiizMC Logo" width="210" height="248">
+        <img class="logo" src="img/logo.png" alt="SchwiizMC Logo" width="210" height="248" fetchpriority="high">
       </div>
       <div class="badges">
         <a class="badge badge-map" href="https://map.schwiizmc.ch" target="_blank" rel="noopener">Live Map <span aria-hidden="true">↗</span></a>
         <span class="badge">Free to join</span>
       </div>
+      <h1>SchwiizMC – Schweizer Minecraft-Server</h1>
       <p class="tagline">Es Schwiizer Minecraft Server Projekt für alli! 🇨🇭🎮</p>
+      <p class="server-intro">Spiele mit Minecraft Java Edition auf <strong>schwiizmc.ch</strong>. Entdecke die Live Map und lerne unsere Schweizer Minecraft-Community auf Discord kennen.</p>
+      <div class="ip-field">
+        <label for="server-ip">Server-IP</label>
+        <div class="ip-row">
+          <input id="server-ip" value="schwiizmc.ch" readonly spellcheck="false">
+          <button type="button" id="copy-ip" hidden>Kopieren</button>
+        </div>
+        <span id="copy-status" role="status"></span>
+      </div>
+      <a class="join-link" href="#mitspielen">So spielst du mit <span aria-hidden="true">↓</span></a>
 
     </header>
 
@@ -71,21 +136,43 @@
               </span>
               <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
             </a>
-
-            <label class="link link-upload" style="--accent:#f5c542">
-              <span class="link-ico" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="#f5c542" stroke-width="2.2" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
-              </span>
-              <span class="link-body">
-                <span class="link-title">Lade ein Foto hoch</span>
-                <span class="link-sub">🔒 Bleibt auf deinem Gerät, nichts wird hochgeladen</span>
-              </span>
-              <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-              <input type="file" accept="image/*" id="morph-file-main">
-            </label>
           </nav>
         </div>
       </div>
+    </section>
+
+    <section class="server-info" id="mitspielen" aria-labelledby="join-title">
+      <p class="section-kicker">JAVA EDITION · SCHWEIZ</p>
+      <h2 id="join-title">So trittst du SchwiizMC bei</h2>
+      <dl class="server-facts">
+        <div><dt>Serveradresse</dt><dd><code>schwiizmc.ch</code></dd></div>
+        <div><dt>Minecraft-Edition</dt><dd>Java Edition</dd></div>
+        <div><dt>Empfohlene Version</dt><dd>26.1.2</dd></div>
+        <div><dt>Community</dt><dd>Schweizer Minecraft-Projekt</dd></div>
+      </dl>
+      <ol class="join-steps">
+        <li>Öffne Minecraft Java Edition und wähle <strong>Mehrspieler</strong>.</li>
+        <li>Klicke auf <strong>Server hinzufügen</strong> und trage <strong>schwiizmc.ch</strong> als Serveradresse ein.</li>
+        <li>Speichere den Eintrag, wähle SchwiizMC aus und verbinde dich.</li>
+      </ol>
+      <p>Du brauchst Hilfe beim Beitreten? Frag uns auf <a href="https://discord.gg/pHsRKqUXRZ">Discord</a>.</p>
+    </section>
+
+    <section class="server-info" aria-labelledby="explore-title">
+      <h2 id="explore-title">Entdecke SchwiizMC</h2>
+      <p>Schau dir unsere Minecraft-Welt auf der <a href="https://map.schwiizmc.ch">Live Map</a> direkt im Browser an. Auf <a href="https://discord.gg/pHsRKqUXRZ">Discord</a> findest du Anschluss an die Community. Weitere Einblicke gibt es auf <a href="https://www.tiktok.com/@schwiizmc">TikTok</a> und <a href="https://www.instagram.com/SchwiizMC">Instagram</a>.</p>
+    </section>
+
+    <section class="server-info faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Fragen zum Server</h2>
+      <h3>Wie lautet die IP von SchwiizMC?</h3>
+      <p>Die Serveradresse ist <strong>schwiizmc.ch</strong>. Trage sie in der Serverliste von Minecraft Java Edition ein.</p>
+      <h3>Kann ich mit Bedrock Edition mitspielen?</h3>
+      <p>Nein. SchwiizMC unterstützt ausschliesslich <strong>Minecraft Java Edition</strong>.</p>
+      <h3>Wo finde ich die Karte?</h3>
+      <p>Die öffentliche Live Map findest du unter <a href="https://map.schwiizmc.ch">map.schwiizmc.ch</a>.</p>
+      <h3>Welche Minecraft-Version brauche ich?</h3>
+      <p>Wir empfehlen <strong>Minecraft Java Edition 26.1.2</strong>. Dank ViaVersion kannst du auch mit anderen Versionen beitreten. Wir können aber nicht garantieren, dass jede Version funktioniert.</p>
     </section>
 
     <footer>
@@ -94,25 +181,6 @@
     </footer>
   </main>
 
-  <div id="morph-modal" hidden role="dialog" aria-modal="true" aria-labelledby="morph-title">
-    <div class="morph-card">
-      <button class="morph-close" id="morph-close" type="button" aria-label="Schließen">×</button>
-      <h2 id="morph-title">DEIN FOTO</h2>
-      <div class="morph-stage"><canvas id="morph-canvas" width="512" height="512"></canvas></div>
-      <div class="morph-progress" id="morph-progress" hidden><div id="morph-bar"></div></div>
-      <div class="morph-status" id="morph-status" aria-live="polite"></div>
-      <div class="morph-buttons">
-        <label class="morph-btn primary" id="morph-pick">📷 Foto auswählen<input type="file" accept="image/*" id="morph-file" hidden></label>
-        <button class="morph-btn" id="morph-replay" type="button" hidden>▶ Nochmal abspielen</button>
-        <button class="morph-btn primary" id="morph-save" type="button" hidden>⬇ Video speichern</button>
-        <button class="morph-btn" id="morph-share" type="button" hidden>📤 Teilen</button>
-      </div>
-      <p class="morph-note">Dein Foto bleibt auf deinem Gerät und wird nirgends hochgeladen.</p>
-    </div>
-  </div>
-
-  <script src="js/script.js?v=20261024-3" defer></script>
-  <script src="js/mp4-muxer.min.js?v=20261113" defer></script>
-  <script src="js/morph.js?v=20261113" defer></script>
+  <script src="js/script.js?v=20261129-ip" defer></script>
 </body>
 </html>
