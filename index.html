@@ -21,7 +21,7 @@
 <meta name="twitter:image" content="https://schwiizmc.ch/img/logo.png">
 <meta name="theme-color" content="#0a1020">
 <link rel="icon" type="image/png" href="img/logo.png">
-<link rel="stylesheet" href="css/style.css?v=20261129-ip">
+<link rel="stylesheet" href="css/style.css?v=20261201-links">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -76,12 +76,10 @@
         <img class="logo" src="img/logo.png" alt="SchwiizMC Logo" width="210" height="248" fetchpriority="high">
       </div>
       <div class="badges">
-        <a class="badge badge-map" href="https://map.schwiizmc.ch" target="_blank" rel="noopener">Live Map <span aria-hidden="true">↗</span></a>
         <span class="badge">Free to join</span>
       </div>
-      <h1>SchwiizMC – Schweizer Minecraft-Server</h1>
-      <p class="tagline">Es Schwiizer Minecraft Server Projekt für alli! 🇨🇭🎮</p>
-      <p class="server-intro">Spiele mit Minecraft Java Edition auf <strong>schwiizmc.ch</strong>. Entdecke die Live Map und lerne unsere Schweizer Minecraft-Community auf Discord kennen.</p>
+      <h1><span>SchwiizMC</span> Schweizer Minecraft-Server</h1>
+      <p class="tagline">Java Edition · Für alli</p>
       <div class="ip-field">
         <label for="server-ip">Server-IP</label>
         <div class="ip-row">
@@ -90,7 +88,6 @@
         </div>
         <span id="copy-status" role="status"></span>
       </div>
-      <a class="join-link" href="#mitspielen">So spielst du mit <span aria-hidden="true">↓</span></a>
 
     </header>
 
@@ -101,9 +98,9 @@
         <img class="sign-img" src="img/sign.webp" alt="" aria-hidden="true">
 
         <div class="sign-content">
-          <!-- <div class="sign-title"><span class="pin">»</span> JOIN ÜS <span class="pin">«</span></div> -->
+          <h2 class="sign-title" id="socials-title">Socials</h2>
 
-          <nav class="links" aria-label="Social Links">
+          <nav class="links" aria-labelledby="socials-title">
             <a class="link" style="--accent:#5865F2" href="https://discord.gg/pHsRKqUXRZ" target="_blank" rel="noopener">
               <span class="link-ico" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="#5865F2"><path d="M20.317 4.369a19.79 19.79 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.249a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.036A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.1 13.1 0 01-1.872-.892.077.077 0 01-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 01.078.009c.12.099.246.198.373.292a.077.077 0 01-.006.127 12.3 12.3 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.84 19.84 0 006.002-3.03.077.077 0 00.032-.056c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.028zM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.42 0-1.333.955-2.42 2.157-2.42 1.21 0 2.176 1.096 2.157 2.42 0 1.334-.955 2.42-2.157 2.42zm7.975 0c-1.183 0-2.157-1.086-2.157-2.42 0-1.333.955-2.42 2.157-2.42 1.21 0 2.176 1.096 2.157 2.42 0 1.334-.946 2.42-2.157 2.42z"/></svg>
@@ -141,38 +138,45 @@
       </div>
     </section>
 
-    <section class="server-info" id="mitspielen" aria-labelledby="join-title">
-      <p class="section-kicker">JAVA EDITION · SCHWEIZ</p>
-      <h2 id="join-title">So trittst du SchwiizMC bei</h2>
-      <dl class="server-facts">
-        <div><dt>Serveradresse</dt><dd><code>schwiizmc.ch</code></dd></div>
-        <div><dt>Minecraft-Edition</dt><dd>Java Edition</dd></div>
-        <div><dt>Empfohlene Version</dt><dd>26.1.2</dd></div>
-        <div><dt>Community</dt><dd>Schweizer Minecraft-Projekt</dd></div>
-      </dl>
-      <ol class="join-steps">
-        <li>Öffne Minecraft Java Edition und wähle <strong>Mehrspieler</strong>.</li>
-        <li>Klicke auf <strong>Server hinzufügen</strong> und trage <strong>schwiizmc.ch</strong> als Serveradresse ein.</li>
-        <li>Speichere den Eintrag, wähle SchwiizMC aus und verbinde dich.</li>
-      </ol>
-      <p>Du brauchst Hilfe beim Beitreten? Frag uns auf <a href="https://discord.gg/pHsRKqUXRZ">Discord</a>.</p>
-    </section>
+    <nav class="other-links" aria-labelledby="other-links-title">
+      <h2 id="other-links-title">Andere Links</h2>
+      <div class="links">
+        <a class="link" href="https://map.schwiizmc.ch" target="_blank" rel="noopener">
+          <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg></span>
+          <span class="link-body"><span class="link-title">Live Map</span><span class="link-sub">map.schwiizmc.ch</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link" href="https://download.schwiizmc.ch" target="_blank" rel="noopener">
+          <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></span>
+          <span class="link-body"><span class="link-title">Download-Manager</span><span class="link-sub">download.schwiizmc.ch</span></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
 
-    <section class="server-info" aria-labelledby="explore-title">
-      <h2 id="explore-title">Entdecke SchwiizMC</h2>
-      <p>Schau dir unsere Minecraft-Welt auf der <a href="https://map.schwiizmc.ch">Live Map</a> direkt im Browser an. Auf <a href="https://discord.gg/pHsRKqUXRZ">Discord</a> findest du Anschluss an die Community. Weitere Einblicke gibt es auf <a href="https://www.tiktok.com/@schwiizmc">TikTok</a> und <a href="https://www.instagram.com/SchwiizMC">Instagram</a>.</p>
-    </section>
-
-    <section class="server-info faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Fragen zum Server</h2>
-      <h3>Wie lautet die IP von SchwiizMC?</h3>
-      <p>Die Serveradresse ist <strong>schwiizmc.ch</strong>. Trage sie in der Serverliste von Minecraft Java Edition ein.</p>
-      <h3>Kann ich mit Bedrock Edition mitspielen?</h3>
-      <p>Nein. SchwiizMC unterstützt ausschliesslich <strong>Minecraft Java Edition</strong>.</p>
-      <h3>Wo finde ich die Karte?</h3>
-      <p>Die öffentliche Live Map findest du unter <a href="https://map.schwiizmc.ch">map.schwiizmc.ch</a>.</p>
-      <h3>Welche Minecraft-Version brauche ich?</h3>
-      <p>Wir empfehlen <strong>Minecraft Java Edition 26.1.2</strong>. Dank ViaVersion kannst du auch mit anderen Versionen beitreten. Wir können aber nicht garantieren, dass jede Version funktioniert.</p>
+    <section class="handbook" aria-labelledby="handbook-title">
+      <h2 id="handbook-title">Serverbüechli</h2>
+      <details open>
+        <summary>So chunsch ine</summary>
+        <ol>
+          <li>Java Edition starten</li>
+          <li>Mehrspieler → Server hinzufügen</li>
+          <li><strong>schwiizmc.ch</strong> eintragen und verbinden</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Version &amp; ViaVersion</summary>
+        <dl>
+          <dt>Empfohlen</dt><dd>Minecraft Java 26.1.2</dd>
+          <dt>Bedrock</dt><dd>Nicht unterstützt</dd>
+          <dt>ViaVersion</dt><dd>Andere Java-Versionen sind möglich. Wir garantieren nicht, dass jede funktioniert.</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>Charte &amp; Kontakt</summary>
+        <p>Spielwelt erkunden → <a href="https://map.schwiizmc.ch">Live Map</a></p>
+        <p>Fragen zum Server → <a href="https://discord.gg/pHsRKqUXRZ">Discord</a></p>
+      </details>
     </section>
 
     <footer>
